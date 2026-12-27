@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "autobrewer",
+  "version": "${version}",
+  "name": "BaseCore AI",
+  "description": "All-in-one AI base automation client mod: Gemini Order chat, 3D A* pathfinder + optional Baritone, autonomous Chest Scanner, Crafting/Smelting/Enchanting/Anvil/Smithing/Brewing pipelines, floating HUD, Survival Guardian, Discord/Telegram alerts, and multilingual /msg auto-reply.",
+  "authors": [
+    "ItzBroxxz_"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.itzbroxxz.autobrewer.AutoBrewerClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
